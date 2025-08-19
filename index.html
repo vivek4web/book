@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colorful Shopping Page</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6f61;
+      color: white;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    .container {
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product {
+      background-color: #ffffffcc;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+
+    .product:hover {
+      transform: scale(1.03);
+    }
+
+    .product img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .product h3 {
+      color: #4b0082;
+    }
+
+    .price {
+      color: #008000;
+      font-weight: bold;
+    }
+
+    .btn {
+      background-color: #ff6f61;
+      color: white;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+
+    .btn:hover {
+      background-color: #e85c50;
+    }
+
+    footer {
+      background-color: #4b0082;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌟 Wlcome To Vip Shop</h1>
+    <p>vivek4web!</p>
+  </header>
+
+  <div class="container">
+    <div class="product">
+      <img src="C:\Users\Shree\Downloads\html5-wow-image-w3c.webp" alt="Product 1">
+      <h3>HTML</h3>
+      <p class="price"</p>
+       <a href="E:\Vs Code\HTMLORDER.html"><button>Learn Htnl</button></a>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200?text=Product+2" alt="Product 2">
+      <h3>Colorful Headphones</h3>
+      <p class="price">3</p>
+      <a href="E:\Vs Code\HTMLORDER.html"><button>Learn Htnl</button></a>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200?text=Product+3" alt="Product 3">
+      <h3>Neon Sneakers</h3>
+      <p class="price"></p>
+      <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product">
+      <img src="https://via.placeholder.com/300x200?text=Product+4" alt="Product 4">
+      <h3>Paint Splash Shirt</h3>
+      <p class="price">$29.99</p>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Colorful Shop. All rights reserved.
+  </footer>
+
+</body>
+</html>
